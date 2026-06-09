@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "code": "RMA",
+    "name": "Real Madrid CF",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/real-madrid-c-f.svg"
+  },
+  {
+    "id": 2,
+    "code": "FCB",
+    "name": "FC Barcelona",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/fc-barcelona.svg"
+  },
+  {
+    "id": 3,
+    "code": "ATM",
+    "name": "Atlético de Madrid",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/atletico-madrid-1.svg"
+  },
+  {
+    "id": 4,
+    "code": "VAL",
+    "name": "Valencia CF",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/valencia-cf.svg"
+  },
+  {
+    "id": 5,
+    "code": "SEV",
+    "name": "Sevilla FC",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/sevilla-fc-1.svg"
+  },
+  {
+    "id": 6,
+    "code": "VIL",
+    "name": "Villarreal CF",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/villarreal-cf.svg"
+  },
+  {
+    "id": 7,
+    "code": "ATH",
+    "name": "Athletic Club",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/athletic-club-bilbao.svg"
+  },
+  {
+    "id": 8,
+    "code": "BET",
+    "name": "Real Betis",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/real-betis-balompie.svg"
+  },
+  {
+    "id": 9,
+    "code": "RSO",
+    "name": "Real Sociedad",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/real-sociedad-2.svg"
+  },
+  {
+    "id": 10,
+    "code": "CEL",
+    "name": "Celta de Vigo",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/real-club-celta-de-vigo.svg"
+  },
+  {
+    "id": 11,
+    "code": "OSA",
+    "name": "CA Osasuna",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/osasuna.svg"
+  },
+  {
+    "id": 12,
+    "code": "GIR",
+    "name": "Girona FC",
+    "logo_url": "https://cdn.worldvectorlogo.com/logos/girona-fc-2.svg"
+  }
+]

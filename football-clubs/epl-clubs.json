@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "code": "ARS",
+        "name": "Arsenal",
+        "logo_url": "https://crests.football-data.org/57.svg"
+    },
+    {
+        "id": 2,
+        "code": "AVL",
+        "name": "Aston Villa",
+        "logo_url": "https://crests.football-data.org/58.svg"
+    },
+    {
+        "id": 3,
+        "code": "BOU",
+        "name": "Bournemouth",
+        "logo_url": "https://crests.football-data.org/1044.svg"
+    },
+    {
+        "id": 4,
+        "code": "BRE",
+        "name": "Brentford",
+        "logo_url": "https://crests.football-data.org/402.svg"
+    },
+    {
+        "id": 5,
+        "code": "BHA",
+        "name": "Brighton & Hove Albion",
+        "logo_url": "https://crests.football-data.org/397.svg"
+    },
+    {
+        "id": 6,
+        "code": "CHE",
+        "name": "Chelsea",
+        "logo_url": "https://crests.football-data.org/61.svg"
+    },
+    {
+        "id": 7,
+        "code": "CRY",
+        "name": "Crystal Palace",
+        "logo_url": "https://crests.football-data.org/354.svg"
+    },
+    {
+        "id": 8,
+        "code": "EVE",
+        "name": "Everton",
+        "logo_url": "https://crests.football-data.org/62.svg"
+    },
+    {
+        "id": 9,
+        "code": "FUL",
+        "name": "Fulham",
+        "logo_url": "https://crests.football-data.org/63.svg"
+    },
+    {
+        "id": 10,
+        "code": "IPS",
+        "name": "Ipswich Town",
+        "logo_url": "https://crests.football-data.org/349.svg"
+    },
+    {
+        "id": 11,
+        "code": "LEI",
+        "name": "Leicester City",
+        "logo_url": "https://crests.football-data.org/338.svg"
+    },
+    {
+        "id": 12,
+        "code": "LIV",
+        "name": "Liverpool",
+        "logo_url": "https://crests.football-data.org/64.svg"
+    },
+    {
+        "id": 13,
+        "code": "MCI",
+        "name": "Manchester City",
+        "logo_url": "https://crests.football-data.org/65.svg"
+    },
+    {
+        "id": 14,
+        "code": "MUN",
+        "name": "Manchester United",
+        "logo_url": "https://crests.football-data.org/66.svg"
+    },
+    {
+        "id": 15,
+        "code": "NEW",
+        "name": "Newcastle United",
+        "logo_url": "https://crests.football-data.org/67.svg"
+    },
+    {
+        "id": 16,
+        "code": "NFO",
+        "name": "Nottingham Forest",
+        "logo_url": "https://crests.football-data.org/351.svg"
+    },
+    {
+        "id": 17,
+        "code": "SOU",
+        "name": "Southampton",
+        "logo_url": "https://crests.football-data.org/340.svg"
+    },
+    {
+        "id": 18,
+        "code": "TOT",
+        "name": "Tottenham Hotspur",
+        "logo_url": "https://crests.football-data.org/73.svg"
+    },
+    {
+        "id": 19,
+        "code": "WHU",
+        "name": "West Ham United",
+        "logo_url": "https://crests.football-data.org/563.svg"
+    },
+    {
+        "id": 20,
+        "code": "WOL",
+        "name": "Wolverhampton Wanderers",
+        "logo_url": "https://crests.football-data.org/76.svg"
+    }
+]
